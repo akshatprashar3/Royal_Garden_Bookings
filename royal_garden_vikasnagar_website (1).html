@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Royal Garden | Vikasnagar — Wedding & Event Venue</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+                    },
+                    colors: {
+                        alabaster: '#F8F5F0',
+                        parchment: '#EFEAE1',
+                        charcoal: '#1F1E1C',
+                        obsidian: '#141312',
+                        champagne: '#B89B6A',
+                        champagneDark: '#9A7F50',
+                        sage: '#6B7D6E',
+                        sageLight: '#E8EEE9'
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; -webkit-tap-highlight-color: transparent; }
+        h1, h2, h3, .font-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+        .glass-bar { backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+    </style>
+</head>
+<body class="bg-alabaster text-charcoal dark:bg-obsidian dark:text-alabaster transition-colors duration-300 pb-32 sm:pb-28 overflow-x-hidden">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-40 glass-bar bg-alabaster/85 dark:bg-obsidian/85 border-b border-charcoal/10 dark:border-alabaster/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <a href="#top" class="flex items-center gap-2.5">
+                <span class="w-9 h-9 rounded-full bg-champagne/20 border border-champagne flex items-center justify-center font-serif font-bold text-champagne text-lg">R</span>
+                <div class="leading-tight">
+                    <div class="font-serif font-bold text-xl tracking-wide">Royal Garden</div>
+                    <div class="text-[10px] uppercase tracking-[0.2em] text-charcoal/60 dark:text-alabaster/60">Vikasnagar</div>
+                </div>
+            </a>
+            <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-charcoal/80 dark:text-alabaster/80">
+                <a href="#packages" class="hover:text-champagne transition">Packages</a>
+                <a href="#customize" class="hover:text-champagne transition">Customize</a>
+                <a href="#calendar" class="hover:text-champagne transition">Availability</a>
+                <a href="#location" class="hover:text-champagne transition">Location</a>
+            </nav>
+            <div class="flex items-center gap-2.5">
+                <button id="theme-toggle" type="button" aria-label="Toggle dark mode"
+                    class="w-9 h-9 rounded-full border border-charcoal/15 dark:border-alabaster/20 flex items-center justify-center hover:bg-champagne/15 transition">
+                    <span id="theme-icon">🌙</span>
+                </button>
+                <a href="#calendar" class="px-4 py-2 rounded-full bg-charcoal text-alabaster dark:bg-champagne dark:text-obsidian text-xs sm:text-sm font-semibold hover:opacity-90 transition">
+                    Check Dates
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="top" class="relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-14 sm:py-20 grid lg:grid-cols-2 gap-10 items-center">
+            <div>
+                <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-sageLight dark:bg-sage/20 text-sage text-xs font-semibold tracking-wide uppercase mb-5">
+                    Fatehpur, Babugarh • Vikasnagar
+                </span>
+                <h1 class="text-4xl sm:text-6xl font-bold leading-[1.08] tracking-tight">
+                    Timeless Celebrations at <span class="text-champagne italic font-medium">Royal Garden</span>
+                </h1>
+                <p class="mt-4 text-base sm:text-lg text-charcoal/70 dark:text-alabaster/70 max-w-xl leading-relaxed">
+                    Craft your wedding, reception, or birthday party with AC &amp; Non-AC halls, royal tent setups, floral mandaps, live catering with volume discounts, and instant online date-locking.
+                </p>
+                <div class="mt-8 flex flex-wrap gap-3">
+                    <a href="#customize" class="px-6 py-3 rounded-full bg-champagne text-obsidian font-semibold text-sm hover:bg-champagneDark hover:text-white transition shadow-sm">
+                        Build Your Package
+                    </a>
+                    <a href="#calendar" class="px-6 py-3 rounded-full border border-charcoal/20 dark:border-alabaster/25 font-semibold text-sm hover:border-champagne hover:text-champagne transition">
+                        Check Available Dates
+                    </a>
+                </div>
+                <div class="mt-8 grid grid-cols-3 gap-4 max-w-md pt-6 border-t border-charcoal/10 dark:border-alabaster/10">
+                    <div>
+                        <div class="font-serif text-2xl font-bold text-champagne">24/7</div>
+                        <div class="text-xs text-charcoal/60 dark:text-alabaster/60">Venue Access</div>
+                    </div>
+                    <div>
+                        <div class="font-serif text-2xl font-bold text-champagne">AC &amp; Lawn</div>
+                        <div class="text-xs text-charcoal/60 dark:text-alabaster/60">Indoor + Outdoor</div>
+                    </div>
+                    <div>
+                        <div class="font-serif text-2xl font-bold text-champagne">Up to 20%</div>
+                        <div class="text-xs text-charcoal/60 dark:text-alabaster/60">Guest Discount</div>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl border border-champagne/25">
+                    <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=80"
+                         alt="Royal Garden Wedding Venue" class="w-full h-full object-cover" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pre-Made Packages -->
+    <section id="packages" class="max-w-7xl mx-auto px-4 sm:px-6 py-12">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-champagne">Step 1 • Choose a Base Tier</span>
+            <h2 class="text-3xl sm:text-5xl font-bold mt-2">Pre-Made Packages</h2>
+            <p class="mt-2 text-sm sm:text-base text-charcoal/70 dark:text-alabaster/70">Select a starting package from budget to grand luxury, then customize every detail below.</p>
+        </div>
+        <div id="packages-grid" class="grid md:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- Live Customizer with Dynamic Slot Photos -->
+    <section id="customize" class="max-w-7xl mx-auto px-4 sm:px-6 py-12">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-champagne">Step 2 • Personalize Every Detail</span>
+            <h2 class="text-3xl sm:text-5xl font-bold mt-2">Live Event Customizer</h2>
+            <p class="mt-2 text-sm sm:text-base text-charcoal/70 dark:text-alabaster/70">Watch preview photos and pricing update instantly as you customize your celebration.</p>
+        </div>
+
+        <div class="space-y-6">
+            <!-- Hall, Flower, DJ, Decor Slots -->
+            <div class="grid md:grid-cols-2 gap-6" id="single-slots-grid"></div>
+
+            <!-- Expanded Tent Alterations -->
+            <div class="rounded-3xl bg-white dark:bg-charcoal/60 border border-charcoal/10 dark:border-alabaster/10 p-6 shadow-sm">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
+                    <div>
+                        <span class="text-[11px] font-semibold uppercase tracking-widest text-champagne">Tent Alterations (Select Multiple)</span>
+                        <h3 class="text-2xl font-bold mt-0.5">Structure, Shamiana &amp; Weather Comfort</h3>
+                    </div>
+                    <img id="tent-preview-img" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=400&q=80"
+                         alt="Tent Preview" class="w-24 h-16 rounded-xl object-cover border border-champagne/30 shrink-0" />
+                </div>
+                <div id="tents-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3"></div>
+            </div>
+
+            <!-- Catering & Snacks + Volume Discount -->
+            <div class="rounded-3xl bg-white dark:bg-charcoal/60 border border-charcoal/10 dark:border-alabaster/10 p-6 shadow-sm">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                    <div>
+                        <span class="text-[11px] font-semibold uppercase tracking-widest text-champagne">Catering &amp; Snacks Quantity Builder</span>
+                        <h3 class="text-2xl font-bold mt-0.5">Guest Count &amp; Volume Discounts</h3>
+                    </div>
+                    <div class="flex items-center gap-3 bg-alabaster dark:bg-obsidian px-4 py-2.5 rounded-2xl border border-champagne/30">
+                        <label for="guest-slider" class="text-xs font-semibold uppercase tracking-wider text-charcoal/70 dark:text-alabaster/70">Guests:</label>
+                        <input id="guest-slider" type="range" min="50" max="1000" step="10" value="250" class="w-32 sm:w-44 accent-[#B89B6A]" />
+                        <span id="guest-count-label" class="font-bold text-champagne text-lg min-w-[3.5rem] text-right">250</span>
+                    </div>
+                </div>
+
+                <!-- Volume Discount Tier Strip -->
+                <div class="mb-6 p-4 rounded-2xl bg-sageLight/70 dark:bg-sage/15 border border-sage/30">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <div class="text-sm font-semibold text-charcoal dark:text-alabaster" id="discount-headline">Volume Discount: 5% OFF per plate</div>
+                        <div class="text-xs font-medium text-sage" id="discount-nudge">Add 50 more guests to unlock 10% OFF!</div>
+                    </div>
+                    <div class="grid grid-cols-3 sm:grid-cols-5 gap-1.5 text-center text-[11px] font-semibold" id="tier-pills"></div>
+                    <div class="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-charcoal/75 dark:text-alabaster/75">
+                        <span id="per-plate-summary">Per Plate: ₹0</span>
+                        <span id="catering-savings-summary" class="font-bold text-sage">You Save: ₹0</span>
+                    </div>
+                </div>
+
+                <div id="catering-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Availability Calendar -->
+    <section id="calendar" class="max-w-7xl mx-auto px-4 sm:px-6 py-12">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-champagne">Step 3 • Reserve Your Date</span>
+            <h2 class="text-3xl sm:text-5xl font-bold mt-2">Live Availability Calendar</h2>
+            <p class="mt-2 text-sm sm:text-base text-charcoal/70 dark:text-alabaster/70">Select any available date to lock it with an advance token via UPI.</p>
+        </div>
+
+        <div class="max-w-3xl mx-auto rounded-3xl bg-white dark:bg-charcoal/60 border border-charcoal/10 dark:border-alabaster/10 p-6 sm:p-8 shadow-sm">
+            <div class="flex items-center justify-between mb-6">
+                <button id="prev-month" type="button" class="px-3.5 py-2 rounded-xl border border-charcoal/15 dark:border-alabaster/20 hover:bg-champagne/15 transition text-sm font-semibold">← Prev</button>
+                <h3 id="cal-month-label" class="text-2xl font-bold"></h3>
+                <button id="next-month" type="button" class="px-3.5 py-2 rounded-xl border border-charcoal/15 dark:border-alabaster/20 hover:bg-champagne/15 transition text-sm font-semibold">Next →</button>
+            </div>
+            <div class="grid grid-cols-7 gap-2 text-center text-xs font-semibold uppercase tracking-wider text-charcoal/50 dark:text-alabaster/50 mb-2">
+                <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+            </div>
+            <div id="calendar-grid" class="grid grid-cols-7 gap-2"></div>
+            <div class="mt-6 flex flex-wrap items-center justify-center gap-5 text-xs text-charcoal/70 dark:text-alabaster/70">
+                <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-sageLight border border-sage"></span> Available</span>
+                <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-red-100 border border-red-400"></span> Booked / Locked</span>
+                <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-champagne"></span> Selected</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location -->
+    <section id="location" class="max-w-7xl mx-auto px-4 sm:px-6 py-12">
+        <div class="rounded-3xl bg-white dark:bg-charcoal/60 border border-charcoal/10 dark:border-alabaster/10 overflow-hidden grid lg:grid-cols-2 shadow-sm">
+            <div class="p-8 sm:p-10 flex flex-col justify-center">
+                <span class="text-xs font-semibold uppercase tracking-[0.2em] text-champagne">Visit Us</span>
+                <h2 class="text-3xl sm:text-4xl font-bold mt-2">Royal Garden, Vikasnagar</h2>
+                <p class="mt-3 text-sm sm:text-base text-charcoal/70 dark:text-alabaster/70 leading-relaxed">
+                    Fatehpur, Babugarh, Vikasnagar, Uttarakhand 248198<br />
+                    Open 24 Hours • Monday through Sunday
+                </p>
+                <div class="mt-6 flex flex-wrap gap-3">
+                    <a id="wa-direct-btn" href="https://wa.me/919876543210" target="_blank" rel="noopener"
+                       class="px-5 py-2.5 rounded-full bg-emerald-600 text-white text-sm font-semibold hover:bg-emerald-700 transition">
+                        WhatsApp Us
+                    </a>
+                    <a href="https://maps.google.com/?q=Royal+Garden+Fatehpur+Babugarh+Vikasnagar+Uttarakhand+248198" target="_blank" rel="noopener"
+                       class="px-5 py-2.5 rounded-full border border-charcoal/20 dark:border-alabaster/25 text-sm font-semibold hover:border-champagne hover:text-champagne transition">
+                        Get Directions
+                    </a>
+                </div>
+            </div>
+            <div class="min-h-[280px] bg-parchment dark:bg-obsidian">
+                <iframe title="Royal Garden Vikasnagar Map" class="w-full h-full min-h-[280px] border-0" loading="lazy"
+                        src="https://maps.google.com/maps?q=Fatehpur%20Babugarh%20Vikasnagar%20Uttarakhand%20248198&t=&z=14&ie=UTF8&iwloc=&output=embed"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="max-w-7xl mx-auto px-4 sm:px-6 pt-6 pb-12 text-center text-xs text-charcoal/60 dark:text-alabaster/60 flex flex-col sm:flex-row items-center justify-between gap-3 border-t border-charcoal/10 dark:border-alabaster/10">
+        <div>© <span id="footer-year"></span> Royal Garden, Vikasnagar. All rights reserved.</div>
+        <button id="open-admin-btn" type="button" class="underline hover:text-champagne transition">Owner / Admin Panel</button>
+    </footer>
+
+    <!-- Sticky Live Estimate Bar -->
+    <div class="fixed bottom-0 inset-x-0 z-30 glass-bar bg-charcoal/95 text-alabaster dark:bg-obsidian/95 border-t border-champagne/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+            <div>
+                <div class="text-[11px] uppercase tracking-wider text-champagne font-semibold" id="bar-pkg-name">Classic Celebration</div>
+                <div class="flex items-baseline gap-2.5">
+                    <span class="font-serif text-2xl font-bold" id="bar-total">₹0</span>
+                    <span class="text-xs text-emerald-400 font-semibold" id="bar-savings"></span>
+                </div>
+            </div>
+            <div class="flex items-center gap-3">
+                <div class="hidden sm:block text-right text-xs text-alabaster/75">
+                    <div>Token to Lock: <strong class="text-champagne" id="bar-token">₹21,000</strong></div>
+                    <div id="bar-date-status">No date selected</div>
+                </div>
+                <button id="bar-book-btn" type="button"
+                    class="px-5 py-2.5 rounded-full bg-champagne text-obsidian font-bold text-sm hover:bg-white transition">
+                    Lock Date →
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal (UPI QR + Deep Link + UTR) -->
+    <div id="checkout-modal" class="hidden fixed inset-0 z-50 bg-black/65 flex items-end sm:items-center justify-center p-0 sm:p-4 overflow-y-auto">
+        <div class="bg-white dark:bg-charcoal rounded-t-3xl sm:rounded-3xl max-w-lg w-full max-h-[92vh] overflow-y-auto p-5 sm:p-7 shadow-2xl border border-champagne/30 sm:my-auto">
+            <div class="flex items-center justify-between mb-4">
+                <div>
+                    <span class="text-[11px] font-semibold uppercase tracking-widest text-champagne">Secure Token Payment</span>
+                    <h3 class="text-2xl font-bold">Lock Your Event Date</h3>
+                </div>
+                <button type="button" id="close-checkout" class="w-8 h-8 rounded-full border border-charcoal/15 dark:border-alabaster/20 hover:bg-charcoal/10">✕</button>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-alabaster dark:bg-obsidian border border-champagne/25 text-xs space-y-1 mb-4">
+                <div class="flex justify-between"><span>Event Date:</span><strong id="chk-date-label">—</strong></div>
+                <div class="flex justify-between"><span>Estimated Total:</span><strong id="chk-total-label">₹0</strong></div>
+                <div class="flex justify-between text-emerald-600 dark:text-emerald-400"><span>Volume Discount Savings:</span><strong id="chk-savings-label">₹0</strong></div>
+                <div class="flex justify-between text-sm pt-1 border-t border-charcoal/10 dark:border-alabaster/10"><span>Balance at Venue:</span><strong id="chk-balance-label">₹0</strong></div>
+            </div>
+
+            <!-- Token Selector -->
+            <div class="grid grid-cols-3 gap-2 mb-4" id="token-selector">
+                <button type="button" data-token="11000" class="token-btn py-2 rounded-xl border text-xs font-bold transition">₹11,000</button>
+                <button type="button" data-token="21000" class="token-btn py-2 rounded-xl border text-xs font-bold transition">₹21,000</button>
+                <button type="button" data-token="51000" class="token-btn py-2 rounded-xl border text-xs font-bold transition">₹51,000</button>
+            </div>
+
+            <!-- UPI QR + Mobile App Link -->
+            <div class="p-4 rounded-2xl bg-alabaster dark:bg-obsidian border border-charcoal/10 dark:border-alabaster/10 flex flex-col sm:flex-row items-center gap-4 mb-4">
+                <img id="upi-qr-img" src="" alt="UPI QR Code" class="w-28 h-28 rounded-xl bg-white p-1.5 border border-champagne/30 shrink-0" />
+                <div class="text-center sm:text-left space-y-2 flex-1">
+                    <div class="text-xs font-semibold">Pay <span id="upi-amount-label" class="text-champagne">₹21,000</span> via UPI</div>
+                    <div class="flex items-center justify-center sm:justify-start gap-2">
+                        <code id="upi-id-text" class="text-xs bg-white dark:bg-charcoal px-2 py-1 rounded border border-charcoal/15 dark:border-alabaster/15">royalgarden@upi</code>
+                        <button type="button" id="copy-upi-btn" class="text-[11px] font-semibold text-champagne hover:underline">Copy</button>
+                    </div>
+                    <a id="upi-deep-link" href="#" class="inline-block w-full sm:w-auto text-center px-4 py-2 rounded-full bg-champagne text-obsidian text-xs font-bold hover:opacity-90 transition">
+                        Open UPI App to Pay
+                    </a>
+                </div>
+            </div>
+
+            <form id="checkout-form" class="space-y-3">
+                <div class="grid sm:grid-cols-2 gap-3">
+                    <input id="chk-name" type="text" required placeholder="Full Name"
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster dark:bg-obsidian border border-charcoal/15 dark:border-alabaster/20 text-sm outline-none focus:border-champagne" />
+                    <input id="chk-phone" type="tel" required placeholder="Phone / WhatsApp"
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster dark:bg-obsidian border border-charcoal/15 dark:border-alabaster/20 text-sm outline-none focus:border-champagne" />
+                </div>
+                <select id="chk-event" class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster dark:bg-obsidian border border-charcoal/15 dark:border-alabaster/20 text-sm outline-none focus:border-champagne">
+                    <option>Wedding</option>
+                    <option>Reception</option>
+                    <option>Engagement / Ring Ceremony</option>
+                    <option>Birthday Party</option>
+                    <option>Corporate / Family Gathering</option>
+                </select>
+                <input id="chk-utr" type="text" required minlength="8" placeholder="Enter 12-digit UPI UTR / Transaction ID"
+                    class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster dark:bg-obsidian border border-champagne text-sm outline-none" />
+                <button type="submit" class="w-full py-3 rounded-full bg-charcoal text-alabaster dark:bg-champagne dark:text-obsidian font-bold text-sm hover:opacity-90 transition">
+                    Confirm Payment &amp; Lock Date
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Digital Receipt Modal -->
+    <div id="receipt-modal" class="hidden fixed inset-0 z-50 bg-black/65 flex items-center justify-center p-4">
+        <div class="bg-white dark:bg-charcoal rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-sage/40 text-center">
+            <div class="w-12 h-12 rounded-full bg-sageLight text-sage flex items-center justify-center mx-auto text-2xl mb-3">✓</div>
+            <h3 class="text-2xl font-bold">Date Locked Successfully!</h3>
+            <p class="text-xs text-charcoal/65 dark:text-alabaster/65 mt-1">Booking ID: <strong id="rec-id" class="text-champagne"></strong></p>
+            <div id="rec-details" class="mt-4 p-4 rounded-2xl bg-alabaster dark:bg-obsidian text-left text-xs space-y-1.5"></div>
+            <div class="mt-5 flex flex-col gap-2.5">
+                <a id="rec-wa-link" href="#" target="_blank" rel="noopener"
+                   class="w-full py-2.5 rounded-full bg-emerald-600 text-white text-sm font-bold hover:bg-emerald-700 transition">
+                    Share Confirmation on WhatsApp
+                </a>
+                <button id="close-receipt" type="button" class="w-full py-2.5 rounded-full border border-charcoal/20 dark:border-alabaster/20 text-sm font-semibold">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Owner / Admin Modal -->
+    <div id="admin-modal" class="hidden fixed inset-0 z-50 bg-black/65 flex items-center justify-center p-4">
+        <div class="bg-white dark:bg-charcoal rounded-3xl max-w-2xl w-full p-6 shadow-2xl border border-champagne/30 max-h-[85vh] overflow-y-auto">
+            <div class="flex items-center justify-between mb-4">
+                <h3 class="text-2xl font-bold">Owner / Admin Bookings</h3>
+                <button id="close-admin" type="button" class="w-8 h-8 rounded-full border border-charcoal/15 dark:border-alabaster/20">✕</button>
+            </div>
+            <div id="admin-bookings-list" class="space-y-2.5 text-xs"></div>
+        </div>
+    </div>
+
+    <script>
+        // ===========================
+        // CONFIGURATION (Edit Here)
+        // ===========================
+        const CONFIG = {
+            WHATSAPP_NUMBER: '919876543210', // Country code + number, no + or spaces
+            UPI_ID: 'royalgarden@upi',       // Your PhonePe / GPay / Paytm Business UPI ID
+            UPI_NAME: 'Royal Garden Vikasnagar',
+            APPS_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbymKwMURIcJXCYQ0xMPHtvCVmFLQFEJJB8iXrY4RLVywwg_oZDmd_UdITBaF9dU4s3XkQ/exec',             // Paste your Google Apps Script /exec URL here
+            ADMIN_PIN: '1234',
+            STORAGE_KEY: 'rg_vikasnagar_bookings_v2'
+        };
+
+        // ===========================
+        // DATA: PACKAGES & ADDONS
+        // ===========================
+        const PACKAGES = [
+            { id: 'budget', name: 'Essential Gathering', tier: 'Budget', price: 45000, guests: 150, badge: 'Best Value', desc: 'Ideal for birthdays, engagements & intimate ceremonies.', items: ['Non-AC Hall Access', 'Basic Seating', 'Clean Restrooms', '24-Hour Slot'] },
+            { id: 'classic', name: 'Classic Celebration', tier: 'Most Popular', price: 95000, guests: 350, badge: 'Most Popular', desc: 'Balanced indoor hall + outdoor lawn celebration package.', items: ['Hall + Outdoor Lawn', 'Standard Tent Canopy', 'Basic Stage Decor', 'Standard DJ Setup'] },
+            { id: 'royal', name: 'Royal Grandeur', tier: 'Luxury', price: 185000, guests: 700, badge: 'All-Inclusive', desc: 'Full grand wedding experience with premium lighting & comfort.', items: ['Full AC Hall + Lawn', 'German Hanger Tent', 'Floral Theme Mandap', 'Pro Club DJ & Truss'] }
+        ];
+
+        const SINGLE_SLOTS = {
+            hall: {
+                title: 'Hall Type (AC / Non-AC)',
+                options: [
+                    { id: 'non-ac', label: 'Non-AC Eating Hall & Lawn', price: 0, img: 'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=500&q=80' },
+                    { id: 'ac-hall', label: 'Full AC Banquet Hall + Lawn', price: 28000, img: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=500&q=80' }
+                ]
+            },
+            flower: {
+                title: 'Flower Costing',
+                options: [
+                    { id: 'fl-none', label: 'Marigold & Local Fresh Flowers', price: 8000, img: 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=500&q=80' },
+                    { id: 'fl-rose', label: 'Orchid & Rose Stage Floral', price: 22000, img: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=500&q=80' },
+                    { id: 'fl-imp', label: 'Imported Floral Mandap', price: 45000, img: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=500&q=80' }
+                ]
+            },
+            dj: {
+                title: 'DJ & Sound Type',
+                options: [
+                    { id: 'dj-std', label: 'Standard DJ + 2 Speakers', price: 10000, img: 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=500&q=80' },
+                    { id: 'dj-club', label: 'Club DJ + LED Truss & Smoke', price: 25000, img: 'https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=500&q=80' },
+                    { id: 'dj-band', label: 'Live Band + Pro Concert Sound', price: 55000, img: 'https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=500&q=80' }
+                ]
+            },
+            decor: {
+                title: 'Decoration Type',
+                options: [
+                    { id: 'dc-simple', label: 'Simple Drapes & Warm Lighting', price: 15000, img: 'https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=500&q=80' },
+                    { id: 'dc-royal', label: 'Royal Theme Mandap & Entry Gate', price: 38000, img: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=500&q=80' },
+                    { id: 'dc-lux', label: 'Luxury Crystal & Fairy-Light Canopy', price: 70000, img: 'https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=500&q=80' }
+                ]
+            }
+        };
+
+        const TENTS = [
+            { id: 't-water', label: 'Waterproof Canopy Extension', price: 12000, img: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=400&q=80' },
+            { id: 't-glass', label: 'AC Glass-House Enclosure', price: 35000, img: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=400&q=80' },
+            { id: 't-vip', label: 'VIP Lounge & Carpeted Walkway', price: 18000, img: 'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=400&q=80' },
+            { id: 't-german', label: 'German Hanger Structure', price: 48000, img: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=400&q=80' },
+            { id: 't-rajwadi', label: 'Royal Rajwadi Shamiana', price: 24000, img: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=400&q=80' },
+            { id: 't-fairy', label: 'Transparent Fairy-Light Roof', price: 29000, img: 'https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=400&q=80' },
+            { id: 't-drape', label: 'Sidewall Draping & Entry Arch', price: 14000, img: 'https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=400&q=80' },
+            { id: 't-mist', label: 'Outdoor Mist Fans / Heating', price: 9500, img: 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=400&q=80' }
+        ];
+
+        const CATERING = [
+            { id: 'cat-snacks', label: 'Welcome Drinks & Starters', perPlate: 180, desc: 'Mocktails + 4 Veg Starters' },
+            { id: 'cat-main', label: 'Royal Main Course', perPlate: 420, desc: 'Paneer, Dal Makhani, Breads, Rice' },
+            { id: 'cat-live', label: 'Live Chaat / Pasta / Tandoor', perPlate: 200, desc: '3 Live Food Counters' },
+            { id: 'cat-sweet', label: 'Desserts & Sweet Counter', perPlate: 120, desc: 'Gulab Jamun, Rasmalai & Ice Cream' }
+        ];
+
+        // ===========================
+        // STATE & STORAGE
+        // ===========================
+        const state = {
+            pkgId: 'classic',
+            hall: 'non-ac',
+            flower: 'fl-none',
+            dj: 'dj-std',
+            decor: 'dc-simple',
+            tents: new Set(),
+            guests: 250,
+            catering: new Set(['cat-snacks', 'cat-main']),
+            selectedDateISO: null,
+            tokenAmount: 21000,
+            calYear: new Date().getFullYear(),
+            calMonth: new Date().getMonth()
+        };
+
+        function loadBookings() {
+            try { return JSON.parse(localStorage.getItem(CONFIG.STORAGE_KEY)) || []; }
+            catch { return []; }
+        }
+        function saveBookings(list) {
+            localStorage.setItem(CONFIG.STORAGE_KEY, JSON.stringify(list));
+        }
+        let bookings = loadBookings();
+
+        const fmt = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
+
+        function generateBookingId() {
+            const year = new Date().getFullYear();
+            const prefix = `RG/${year}/`;
+            let maxNum = 0;
+            bookings.forEach(b => {
+                if (b.id && b.id.startsWith(prefix)) {
+                    const num = parseInt(b.id.split('/').pop(), 10);
+                    if (!isNaN(num) && num > maxNum) maxNum = num;
+                }
+            });
+            return `${prefix}${String(maxNum + 1).padStart(3, '0')}`;
+        }
+
+        function getVolumeDiscount(guests) {
+            if (guests >= 750) return { pct: 20, next: null };
+            if (guests >= 500) return { pct: 15, next: { at: 750, pct: 20 } };
+            if (guests >= 300) return { pct: 10, next: { at: 500, pct: 15 } };
+            if (guests >= 150) return { pct: 5, next: { at: 300, pct: 10 } };
+            return { pct: 0, next: { at: 150, pct: 5 } };
+        }
+
+        function computeTotals() {
+            const pkg = PACKAGES.find(p => p.id === state.pkgId) || PACKAGES[0];
+            const addons = [];
+            let addonsTotal = 0;
+
+            Object.keys(SINGLE_SLOTS).forEach(key => {
+                const opt = SINGLE_SLOTS[key].options.find(o => o.id === state[key]);
+                if (opt && opt.price > 0) {
+                    addons.push({ label: opt.label, price: opt.price });
+                    addonsTotal += opt.price;
+                }
+            });
+
+            TENTS.forEach(t => {
+                if (state.tents.has(t.id)) {
+                    addons.push({ label: t.label, price: t.price });
+                    addonsTotal += t.price;
+                }
+            });
+
+            let perPlateBase = 0;
+            CATERING.forEach(c => {
+                if (state.catering.has(c.id)) {
+                    perPlateBase += c.perPlate;
+                    addons.push({ label: `${c.label} (${state.guests} guests)`, price: c.perPlate * state.guests });
+                }
+            });
+
+            const vol = getVolumeDiscount(state.guests);
+            const cateringRaw = perPlateBase * state.guests;
+            const cateringSavings = Math.round(cateringRaw * (vol.pct / 100));
+            const cateringNet = cateringRaw - cateringSavings;
+            const perPlateNet = Math.round(perPlateBase * (1 - vol.pct / 100));
+
+            const total = pkg.price + addonsTotal + cateringNet;
+            const balance = Math.max(0, total - state.tokenAmount);
+
+            return { pkg, addons, perPlateBase, perPlateNet, cateringSavings, vol, total, balance };
+        }
+
+        // ===========================
+        // RENDERERS
+        // ===========================
+        function renderPackages() {
+            const grid = document.getElementById('packages-grid');
+            grid.innerHTML = PACKAGES.map(p => {
+                const active = p.id === state.pkgId;
+                return `
+                    <button type="button" data-pkg="${p.id}"
+                        class="text-left rounded-3xl p-6 border transition shadow-sm flex flex-col justify-between ${active ? 'bg-charcoal text-alabaster border-champagne ring-2 ring-champagne/40 dark:bg-obsidian' : 'bg-white dark:bg-charcoal/60 border-charcoal/10 dark:border-alabaster/10 hover:border-champagne'}">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full ${active ? 'bg-champagne text-obsidian' : 'bg-sageLight text-sage'}">${p.badge}</span>
+                                <span class="text-xs opacity-70">Up to ${p.guests} guests</span>
+                            </div>
+                            <h3 class="text-2xl font-bold">${p.name}</h3>
+                            <p class="text-xs mt-1.5 opacity-75">${p.desc}</p>
+                            <div class="font-serif text-3xl font-bold text-champagne mt-4">${fmt(p.price)}</div>
+                            <ul class="mt-4 space-y-1.5 text-xs opacity-85">
+                                ${p.items.map(i => `<li>✓ ${i}</li>`).join('')}
+                            </ul>
+                        </div>
+                        <div class="mt-5 pt-3 border-t border-current/10 text-xs font-bold ${active ? 'text-champagne' : ''}">
+                            ${active ? '✓ Selected Base Tier' : 'Select This Package →'}
+                        </div>
+                    </button>`;
+            }).join('');
+
+            grid.querySelectorAll('[data-pkg]').forEach(btn => {
+                btn.onclick = () => {
+                    state.pkgId = btn.dataset.pkg;
+                    renderAll();
+                };
+            });
+        }
+
+        function renderSingleSlots() {
+            const container = document.getElementById('single-slots-grid');
+            container.innerHTML = Object.entries(SINGLE_SLOTS).map(([key, slot]) => {
+                const selectedOpt = slot.options.find(o => o.id === state[key]) || slot.options[0];
+                return `
+                    <div class="rounded-3xl bg-white dark:bg-charcoal/60 border border-charcoal/10 dark:border-alabaster/10 p-5 shadow-sm">
+                        <div class="flex items-center justify-between gap-3 mb-4">
+                            <div>
+                                <span class="text-[10px] font-semibold uppercase tracking-widest text-champagne">Custom Slot</span>
+                                <h3 class="text-xl font-bold">${slot.title}</h3>
+                            </div>
+                            <img src="${selectedOpt.img}" alt="${selectedOpt.label}" class="w-20 h-14 rounded-xl object-cover border border-champagne/30 shrink-0" />
+                        </div>
+                        <div class="space-y-2">
+                            ${slot.options.map(opt => {
+                                const isActive = opt.id === state[key];
+                                return `
+                                    <button type="button" data-slot="${key}" data-opt="${opt.id}"
+                                        class="w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl border text-left text-xs transition ${isActive ? 'border-champagne bg-champagne/10 font-bold' : 'border-charcoal/10 dark:border-alabaster/10 hover:border-champagne/50'}">
+                                        <span>${opt.label}</span>
+                                        <span class="text-champagne font-semibold">${opt.price === 0 ? 'Included' : '+' + fmt(opt.price)}</span>
+                                    </button>`;
+                            }).join('')}
+                        </div>
+                    </div>`;
+            }).join('');
+
+            container.querySelectorAll('[data-slot]').forEach(btn => {
+                btn.onclick = () => {
+                    state[btn.dataset.slot] = btn.dataset.opt;
+                    renderAll();
+                };
+            });
+        }
+
+        function renderTents() {
+            const grid = document.getElementById('tents-grid');
+            grid.innerHTML = TENTS.map(t => {
+                const active = state.tents.has(t.id);
+                return `
+                    <button type="button" data-tent="${t.id}"
+                        class="text-left p-3.5 rounded-2xl border transition flex flex-col justify-between ${active ? 'border-champagne bg-champagne/10 ring-1 ring-champagne/40' : 'border-charcoal/10 dark:border-alabaster/10 hover:border-champagne/50'}">
+                        <div class="text-xs font-semibold">${t.label}</div>
+                        <div class="mt-2 flex items-center justify-between text-[11px]">
+                            <span class="text-champagne font-bold">+${fmt(t.price)}</span>
+                            <span>${active ? '✓ Added' : '+ Add'}</span>
+                        </div>
+                    </button>`;
+            }).join('');
+
+            grid.querySelectorAll('[data-tent]').forEach(btn => {
+                btn.onclick = () => {
+                    const id = btn.dataset.tent;
+                    const t = TENTS.find(x => x.id === id);
+                    if (state.tents.has(id)) state.tents.delete(id);
+                    else state.tents.add(id);
+                    if (t) document.getElementById('tent-preview-img').src = t.img;
+                    renderAll();
+                };
+            });
+        }
+
+        function renderCatering() {
+            const { perPlateBase, perPlateNet, cateringSavings, vol } = computeTotals();
+            document.getElementById('guest-count-label').textContent = state.guests;
+            document.getElementById('discount-headline').textContent =
+                vol.pct > 0 ? `Volume Discount Unlocked: ${vol.pct}% OFF per plate` : 'Standard Catering Rate (0% Discount)';
+            document.getElementById('discount-nudge').textContent =
+                vol.next ? `Add ${vol.next.at - state.guests} more guests to unlock ${vol.next.pct}% OFF!` : 'Maximum 20% discount unlocked!';
+
+            const tiers = [
+                { label: '50+', pct: 0, active: vol.pct === 0 },
+                { label: '150+', pct: 5, active: vol.pct === 5 },
+                { label: '300+', pct: 10, active: vol.pct === 10 },
+                { label: '500+', pct: 15, active: vol.pct === 15 },
+                { label: '750+', pct: 20, active: vol.pct === 20 }
+            ];
+            document.getElementById('tier-pills').innerHTML = tiers.map(t =>
+                `<div class="py-1.5 rounded-lg border ${t.active ? 'bg-sage text-white border-sage' : 'bg-white/70 dark:bg-obsidian/60 border-charcoal/10 dark:border-alabaster/10 opacity-70'}">${t.label} (${t.pct}%)</div>`
+            ).join('');
+
+            document.getElementById('per-plate-summary').innerHTML =
+                vol.pct > 0
+                    ? `Per Plate: <span class="line-through opacity-60">${fmt(perPlateBase)}</span> <strong class="text-champagne">${fmt(perPlateNet)}</strong> × ${state.guests}`
+                    : `Per Plate: <strong>${fmt(perPlateBase)}</strong> × ${state.guests}`;
+            document.getElementById('catering-savings-summary').textContent = `You Save: ${fmt(cateringSavings)}`;
+
+            const grid = document.getElementById('catering-grid');
+            grid.innerHTML = CATERING.map(c => {
+                const active = state.catering.has(c.id);
+                return `
+                    <button type="button" data-cat="${c.id}"
+                        class="text-left p-4 rounded-2xl border transition ${active ? 'border-champagne bg-champagne/10' : 'border-charcoal/10 dark:border-alabaster/10 hover:border-champagne/50'}">
+                        <div class="text-xs font-bold">${c.label}</div>
+                        <div class="text-[11px] opacity-70 mt-0.5">${c.desc}</div>
+                        <div class="mt-2 flex items-center justify-between text-xs font-semibold">
+                            <span class="text-champagne">${fmt(c.perPlate)} / plate</span>
+                            <span>${active ? '✓ Selected' : '+ Add'}</span>
+                        </div>
+                    </button>`;
+            }).join('');
+
+            grid.querySelectorAll('[data-cat]').forEach(btn => {
+                btn.onclick = () => {
+                    const id = btn.dataset.cat;
+                    if (state.catering.has(id)) state.catering.delete(id);
+                    else state.catering.add(id);
+                    renderAll();
+                };
+            });
+        }
+
+        function renderSummaryBar() {
+            const { pkg, total, cateringSavings } = computeTotals();
+            document.getElementById('bar-pkg-name').textContent = pkg.name;
+            document.getElementById('bar-total').textContent = fmt(total);
+            document.getElementById('bar-savings').textContent = cateringSavings > 0 ? `Saved ${fmt(cateringSavings)}` : '';
+            document.getElementById('bar-token').textContent = fmt(state.tokenAmount);
+            document.getElementById('bar-date-status').textContent = state.selectedDateISO ? `Selected: ${state.selectedDateISO}` : 'No date selected';
+        }
+
+        function renderCalendar() {
+            const months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+            document.getElementById('cal-month-label').textContent = `${months[state.calMonth]} ${state.calYear}`;
+
+            const firstDay = new Date(state.calYear, state.calMonth, 1).getDay();
+            const daysInMonth = new Date(state.calYear, state.calMonth + 1, 0).getDate();
+            const bookedSet = new Set(bookings.map(b => b.date));
+            const todayIso = new Date().toISOString().split('T')[0];
+
+            let html = '';
+            for (let i = 0; i < firstDay; i++) html += `<div></div>`;
+            for (let d = 1; d <= daysInMonth; d++) {
+                const iso = `${state.calYear}-${String(state.calMonth + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+                const isBooked = bookedSet.has(iso);
+                const isPast = iso < todayIso;
+                const isSelected = state.selectedDateISO === iso;
+
+                let cls = 'bg-sageLight/70 dark:bg-sage/20 border-sage/40 hover:border-champagne';
+                if (isPast) cls = 'opacity-35 cursor-not-allowed border-charcoal/10';
+                else if (isBooked) cls = 'bg-red-100 dark:bg-red-900/30 border-red-400 text-red-700 dark:text-red-300 line-through cursor-not-allowed';
+                else if (isSelected) cls = 'bg-champagne text-obsidian border-champagne font-bold';
+
+                html += `<button type="button" data-date="${iso}" ${isBooked || isPast ? 'disabled' : ''}
+                    class="h-11 sm:h-12 rounded-xl border text-xs sm:text-sm font-medium transition ${cls}">${d}</button>`;
+            }
+            const grid = document.getElementById('calendar-grid');
+            grid.innerHTML = html;
+            grid.querySelectorAll('[data-date]').forEach(btn => {
+                btn.onclick = () => {
+                    state.selectedDateISO = btn.dataset.date;
+                    renderCalendar();
+                    renderSummaryBar();
+                    openCheckout();
+                };
+            });
+        }
+
+        function updateUpiUi() {
+            const { total, cateringSavings, balance } = computeTotals();
+            document.getElementById('chk-date-label').textContent = state.selectedDateISO || '—';
+            document.getElementById('chk-total-label').textContent = fmt(total);
+            document.getElementById('chk-savings-label').textContent = '-' + fmt(cateringSavings);
+            document.getElementById('chk-balance-label').textContent = fmt(balance);
+            document.getElementById('upi-amount-label').textContent = fmt(state.tokenAmount);
+            document.getElementById('upi-id-text').textContent = CONFIG.UPI_ID;
+
+            const upiLink = `upi://pay?pa=${encodeURIComponent(CONFIG.UPI_ID)}&pn=${encodeURIComponent(CONFIG.UPI_NAME)}&am=${state.tokenAmount}&cu=INR&tn=${encodeURIComponent('Token ' + (state.selectedDateISO || ''))}`;
+            document.getElementById('upi-deep-link').href = upiLink;
+            document.getElementById('upi-qr-img').src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(upiLink)}`;
+
+            document.querySelectorAll('.token-btn').forEach(btn => {
+                const active = Number(btn.dataset.token) === state.tokenAmount;
+                btn.className = `token-btn py-2 rounded-xl border text-xs font-bold transition ${active ? 'bg-champagne text-obsidian border-champagne' : 'border-charcoal/15 dark:border-alabaster/20 hover:border-champagne'}`;
+            });
+            renderSummaryBar();
+        }
+
+        function openCheckout() {
+            if (!state.selectedDateISO) {
+                document.getElementById('calendar').scrollIntoView({ behavior: 'smooth' });
+                return;
+            }
+            updateUpiUi();
+            document.getElementById('checkout-modal').classList.remove('hidden');
+        }
+
+        function renderAll() {
+            renderPackages();
+            renderSingleSlots();
+            renderTents();
+            renderCatering();
+            renderSummaryBar();
+        }
+
+        // ===========================
+        // EVENTS & INIT
+        // ===========================
+        document.getElementById('footer-year').textContent = new Date().getFullYear();
+        document.getElementById('wa-direct-btn').href = `https://wa.me/${CONFIG.WHATSAPP_NUMBER}`;
+
+        // Theme Toggle
+        const themeBtn = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+        if (localStorage.getItem('rg_theme') === 'dark') {
+            document.documentElement.classList.add('dark');
+            themeIcon.textContent = '☀️';
+        }
+        themeBtn.onclick = () => {
+            const isDark = document.documentElement.classList.toggle('dark');
+            localStorage.setItem('rg_theme', isDark ? 'dark' : 'light');
+            themeIcon.textContent = isDark ? '☀️' : '🌙';
+        };
+
+        document.getElementById('guest-slider').oninput = (e) => {
+            state.guests = Number(e.target.value);
+            renderCatering();
+            renderSummaryBar();
+        };
+
+        document.getElementById('prev-month').onclick = () => {
+            state.calMonth--;
+            if (state.calMonth < 0) { state.calMonth = 11; state.calYear--; }
+            renderCalendar();
+        };
+        document.getElementById('next-month').onclick = () => {
+            state.calMonth++;
+            if (state.calMonth > 11) { state.calMonth = 0; state.calYear++; }
+            renderCalendar();
+        };
+
+        document.getElementById('bar-book-btn').onclick = openCheckout;
+        document.getElementById('close-checkout').onclick = () => document.getElementById('checkout-modal').classList.add('hidden');
+        document.getElementById('close-receipt').onclick = () => document.getElementById('receipt-modal').classList.add('hidden');
+
+        document.querySelectorAll('.token-btn').forEach(btn => {
+            btn.onclick = () => {
+                state.tokenAmount = Number(btn.dataset.token);
+                updateUpiUi();
+            };
+        });
+
+        document.getElementById('copy-upi-btn').onclick = () => {
+            navigator.clipboard?.writeText(CONFIG.UPI_ID);
+            document.getElementById('copy-upi-btn').textContent = 'Copied!';
+            setTimeout(() => document.getElementById('copy-upi-btn').textContent = 'Copy', 1500);
+        };
+
+        document.getElementById('checkout-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const { pkg, addons, cateringSavings, vol, total, balance } = computeTotals();
+            const newBooking = {
+                id: generateBookingId(),
+                date: state.selectedDateISO,
+                name: document.getElementById('chk-name').value.trim(),
+                phone: document.getElementById('chk-phone').value.trim(),
+                event: document.getElementById('chk-event').value,
+                utr: document.getElementById('chk-utr').value.trim(),
+                pkgName: pkg.name,
+                addons: addons.map(a => a.label),
+                discountPct: vol.pct,
+                discountSavings: cateringSavings,
+                total,
+                token: state.tokenAmount,
+                balance
+            };
+
+            if (CONFIG.APPS_SCRIPT_URL) {
+                try {
+                    const res = await fetch(CONFIG.APPS_SCRIPT_URL, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                        body: JSON.stringify(newBooking)
+                    });
+                    const result = await res.json();
+                    if (result.ok && result.bookingId) newBooking.id = result.bookingId;
+                } catch (err) {
+                    console.warn('Sheet sync failed, saved locally:', err);
+                }
+            }
+
+            bookings.push(newBooking);
+            saveBookings(bookings);
+            renderCalendar();
+            document.getElementById('checkout-modal').classList.add('hidden');
+            e.target.reset();
+
+            document.getElementById('rec-id').textContent = newBooking.id;
+            document.getElementById('rec-details').innerHTML = `
+                <div><strong>Name:</strong> ${newBooking.name}</div>
+                <div><strong>Date:</strong> ${newBooking.date}</div>
+                <div><strong>Package:</strong> ${newBooking.pkgName}</div>
+                <div><strong>Total:</strong> ${fmt(newBooking.total)}</div>
+                <div><strong>Token Paid:</strong> ${fmt(newBooking.token)} (UTR: ${newBooking.utr})</div>
+                <div><strong>Balance Due:</strong> ${fmt(newBooking.balance)}</div>
+            `;
+            const waText = `Royal Garden Booking Confirmation\nID: ${newBooking.id}\nName: ${newBooking.name}\nDate: ${newBooking.date}\nPackage: ${newBooking.pkgName}\nTotal: ${fmt(newBooking.total)}\nToken Paid: ${fmt(newBooking.token)}\nUTR: ${newBooking.utr}\nBalance Due: ${fmt(newBooking.balance)}`;
+            document.getElementById('rec-wa-link').href = `https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(waText)}`;
+            document.getElementById('receipt-modal').classList.remove('hidden');
+        });
+
+        // Owner / Admin Panel
+        document.getElementById('open-admin-btn').onclick = () => {
+            const list = document.getElementById('admin-bookings-list');
+            list.innerHTML = bookings.length === 0
+                ? '<div class="opacity-60">No bookings recorded yet.</div>'
+                : bookings.map((b, idx) => `
+                    <div class="p-3 rounded-xl border border-charcoal/10 dark:border-alabaster/10 flex flex-wrap items-center justify-between gap-2">
+                        <div>
+                            <div class="font-bold">${b.id} • ${b.date}</div>
+                            <div class="opacity-75">${b.name} (${b.phone}) • ${b.pkgName} • UTR: ${b.utr || '—'}</div>
+                            <div class="text-champagne font-semibold">Total: ${fmt(b.total)} | Token: ${fmt(b.token)} | Bal: ${fmt(b.balance)}</div>
+                        </div>
+                        <button type="button" data-del="${idx}" class="px-3 py-1 rounded-lg bg-red-100 text-red-700 font-semibold">Release</button>
+                    </div>`).join('');
+            list.querySelectorAll('[data-del]').forEach(btn => {
+                btn.onclick = () => {
+                    bookings.splice(Number(btn.dataset.del), 1);
+                    saveBookings(bookings);
+                    renderCalendar();
+                    document.getElementById('open-admin-btn').click();
+                };
+            });
+            document.getElementById('admin-modal').classList.remove('hidden');
+        };
+        document.getElementById('close-admin').onclick = () => document.getElementById('admin-modal').classList.add('hidden');
+
+        // Initial Render + Live Google Sheet Calendar Sync
+        renderAll();
+        renderCalendar();
+
+        if (CONFIG.APPS_SCRIPT_URL) {
+            fetch(CONFIG.APPS_SCRIPT_URL)
+                .then(r => r.json())
+                .then(data => {
+                    if (Array.isArray(data.bookedDates)) {
+                        const existing = new Set(bookings.map(b => b.date));
+                        data.bookedDates.forEach(dateIso => {
+                            if (!existing.has(dateIso)) {
+                                bookings.push({ id: 'SYNCED', date: dateIso, name: 'Booked (Sheet)', phone: '', event: 'Confirmed', pkgName: 'Synced', addons: [], total: 0, token: 0, balance: 0 });
+                            }
+                        });
+                        renderCalendar();
+                    }
+                })
+                .catch(err => console.warn('Could not load live dates from Sheet:', err));
+        }
+    </script>
+</body>
+</html>
